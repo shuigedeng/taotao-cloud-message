@@ -36,7 +36,7 @@ import org.springframework.web.socket.server.HandshakeInterceptor;
     SystemWebsocketEventListenerConfiguration.class,
     NotifyWebsocketEventListenerConfiguration.class
 })
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @RequiredArgsConstructor
 public class AdminWebSocketAutoConfiguration {
 
